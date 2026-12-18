@@ -1,0 +1,7 @@
+{
+  "name": "nightguard-demo",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": { "check": "node --test tests/order-total.test.mjs" }
+}
